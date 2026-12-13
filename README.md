@@ -49,10 +49,21 @@ The dataset includes:
 - Average Order Value
 
 ## Key Findings
-*To be completed after running the analysis and validating the actual results.*
+1. Highest revenue region: West
+   Revenue: 739,813.61
 
-## Business Recommendations
-*Recommendations will be added based on the findings from the analysis.*
+2. Highest profit region: West
+
+3. Highest revenue category: Technology
+
+4. Highest profit category: Technology
+
+5. Top revenue-generating product: Canon imageCLASS 2200 Advanced Copier
+
+6. Lowest-profit product: Cubify CubeX 3D Printer Double Head Print
+
+7. Discount category with lowest total profit: 40%+
+   
 
 ## Project Structure
 - `data/` – Original dataset
